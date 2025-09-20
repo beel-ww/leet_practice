@@ -64,8 +64,9 @@ letters = {
 }
 
 def kthChar(k, s="a"):
-    if len(s) - 1 >= k:
-        return s[k]
+    idx = k-1
+    if len(s) - 1 >= idx:
+        return s[idx]
     else:
         new_str = ""
         for i in s:
